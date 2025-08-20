@@ -1,5 +1,8 @@
 playwright==1.40.0
 requests==2.31.0
 beautifulsoup4==4.12.2
-gradio==4.19.0
+gradio==5.32.1
 loguru==0.7.2
+faster_whisper~=1.1.1
+python-dotenv>=0.21.0
+pyJianYingDraft>=0.2.4
